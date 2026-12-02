@@ -37,4 +37,15 @@ Tables:
 - `transactions`
 
 ## Developed By
-Class XII – Computer Science
+
+## Project Developed By
+
+| Student Name | Roll Number | Class & Section |
+|---|---|---|
+| Shreyash Mali | 31 | XII – D |
+| Shlok Giri | 29 | XII – D |
+
+**Subject:** Computer Science  
+**Project Title:** NEXUS BANK – Smart Banking Management System  
+**Technologies:** Python and MySQL
+
